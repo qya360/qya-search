@@ -63,7 +63,7 @@ qya_search_dll(qya_search_shell "QYaSearch.Shell"
 )
 target_link_libraries(qya_search_shell PUBLIC qya_search_page qya_search_services ${QYA_SEARCH_LIBS} PRIVATE ${QYA_SEARCH_WIN_LIBS})
 
-set(QYA_APP_ICON "${CMAKE_CURRENT_SOURCE_DIR}/resources/qya-search.ico")
+set(QYA_APP_ICON "${CMAKE_CURRENT_SOURCE_DIR}/resources/qya-search-plate.ico")
 configure_file("${CMAKE_CURRENT_SOURCE_DIR}/resources/app.rc.in" "${CMAKE_BINARY_DIR}/resources/app.rc" @ONLY)
 set(QYA_APP_RC "${CMAKE_BINARY_DIR}/resources/app.rc")
 add_executable(qya_search WIN32 "${CMAKE_CURRENT_SOURCE_DIR}/app/main.cpp" "${QYA_APP_RC}")
